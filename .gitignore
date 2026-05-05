@@ -1,0 +1,36 @@
+.idea/
+
+# Dart-UI
+# Ignore build/cache/generated files, keep source platform folders tracked
+Dart-UI/.dart_tool/
+Dart-UI/.flutter-plugins
+Dart-UI/.flutter-plugins-dependencies
+Dart-UI/.packages
+Dart-UI/.metadata
+Dart-UI/build/
+Dart-UI/pubspec.lock
+Dart-UI/.idea/
+
+# Flutter generated platform artifacts
+Dart-UI/**/Flutter/ephemeral/
+Dart-UI/**/Flutter/Generated.xcconfig
+Dart-UI/**/Flutter/flutter_export_environment.sh
+Dart-UI/**/generated_plugin_registrant.dart
+
+# NestJS-BE
+NestJS-BE/node_modules/
+NestJS-BE/dist/
+NestJS-BE/coverage/
+NestJS-BE/.cache/
+NestJS-BE/.turbo/
+NestJS-BE/.eslintcache
+NestJS-BE/*.tsbuildinfo
+NestJS-BE/npm-debug.log*
+NestJS-BE/yarn-debug.log*
+NestJS-BE/yarn-error.log*
+NestJS-BE/pnpm-debug.log*
+
+# Backend environment files
+NestJS-BE/.env
+NestJS-BE/.env.*
+!NestJS-BE/.env.example
